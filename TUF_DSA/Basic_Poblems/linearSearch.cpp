@@ -16,7 +16,6 @@ public:
 int main() {
     Solution ret;
     
-
     int n, target;
     cin >> n >> target; 
 

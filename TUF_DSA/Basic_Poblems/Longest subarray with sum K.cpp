@@ -1,32 +1,35 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int main(){
-    vector<int> arr;
+class Solution{
+public:
+    int longestSubarray(vector<int> &nums, int k){
+        unordered_map<int,int> mp;
 
-    for(int i = 0 ; i < arr.size() ; i++){
-        int val;
-        cin >> val;
-        arr.push_back(val);
+        int ind = 0;
+        int sum = 0, count = 0;
+        for(int i = 0 ; i < nums.size() ; i++){
+            // if()
+        }
+    }
+};
+
+int main(){
+    Solution sol;
+
+    int n;
+    cin >> n;
+    vector<int> nums;
+
+    for(int i = 0 ; i < n ; i++){
+        int val; cin >> val;
+        nums.push_back(val);
     }
     int target;
     cin >> target;
-    int left = 0, right = 0;
-    int sum = arr[0], count = 1, maxi = 0;
 
 
-    while(left < right){
-        sum += arr[right];
-        count++;
+    cout << sol.longestSubarray(nums,target);
 
-        if(sum == target){
-            maxi = max(count,maxi);
-        }else if(sum > target){
-            sum -= arr[left];
-            left++;
-            count--;
-        }else{
-
-        }
-    }
+    return 0;
 }
