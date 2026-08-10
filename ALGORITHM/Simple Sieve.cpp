@@ -13,10 +13,10 @@ int main(){
     cin >> n;
 
     int prime[n+1];
+    prime[0] = 0;
+    prime[1] = 0;
     for(int i = 0 ; i <= n+1 ; i++){
         prime[i] = 1;
-        prime[0] = 0;
-        prime[1] = 0;
     }
     
     for(int i = 2 ; i <= n ; i++){
