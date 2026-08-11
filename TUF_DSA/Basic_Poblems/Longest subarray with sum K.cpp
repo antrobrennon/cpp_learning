@@ -4,13 +4,25 @@ using namespace std;
 class Solution{
 public:
     int longestSubarray(vector<int> &nums, int k){
-        unordered_map<int,int> mp;
+        int ind = 0, n = nums.size(), i = 0;
+        int sum = 0, count = 0, ans = 0;
+        while(i < n){
+            if(sum + nums[i] <= k){
+                sum += nums[i];
+                count++;
+                i++;
 
-        int ind = 0;
-        int sum = 0, count = 0;
-        for(int i = 0 ; i < nums.size() ; i++){
-            // if()
+
+                if(sum == k){
+                    ans = max(count,ans);
+                }
+            }else{
+                count--;
+                sum -= nums[ind];
+                ind++;
+            }
         }
+        return ans;
     }
 };
 
